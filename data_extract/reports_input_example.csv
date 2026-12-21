@@ -1,0 +1,4 @@
+report_name,property_id,start_date,end_date,dimensions,metrics,filters,currency
+channel_daily,,2026-11-01,2026-11-30,date|sessionDefaultChannelGroup,sessions|totalUsers|keyEvents,,
+email_landing,,28daysAgo,yesterday,landingPage|deviceCategory,sessions|engagementRate,sessionMedium equals email; sessions >= 10,
+items_two_countries,,2026-11-01,2026-11-30,country|itemName,itemsPurchased|itemRevenue,country in Germany|France; itemName not_empty,USD

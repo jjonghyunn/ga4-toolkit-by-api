@@ -1,0 +1,6 @@
+type,name,display_name,scope,measurement_unit,restricted_type,counting_method,description
+custom_dimension,member_tier,Member Tier,USER,,,,Loyalty tier of the user
+custom_dimension,article_author,Article Author,EVENT,,,,Author name sent with page_view
+custom_metric,video_seconds,Video Seconds,EVENT,SECONDS,,,Seconds watched per event
+key_event,sign_up,,,,,ONCE_PER_EVENT,
+key_event,generate_lead,,,,,ONCE_PER_SESSION,

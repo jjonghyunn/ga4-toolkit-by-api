@@ -1,0 +1,25 @@
+# 인증 파일 (절대 커밋 금지)
+*service_account*.json
+*credentials*.json
+*client_secret*.json
+*token*.json
+key/
+
+# 실제 입력값과 실행 결과 (예시는 *_example.csv 만 올린다)
+*.csv
+!*_example.csv
+output/
+
+# 업로드 제외
+WORKLOG.md
+LOCAL_NOTES.md
+old/
+*backup*
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,8 @@
+audience_name,description,duration_days,exclusion,clause,clause_type,scope,group,field,op,value
+Cart Abandoners,Added to cart but did not purchase,30,TEMPORARILY,1,INCLUDE,USER,1,event,equals,add_to_cart
+Cart Abandoners,,,,2,EXCLUDE,USER,1,event,equals,purchase
+Email or Referral Visitors,Mobile sessions from email or referral,60,,1,INCLUDE,SESSION,1,sessionMedium,equals,email
+Email or Referral Visitors,,,,1,INCLUDE,SESSION,1,sessionMedium,equals,referral
+Email or Referral Visitors,,,,1,INCLUDE,SESSION,2,deviceCategory,equals,mobile
+Selected Countries,Visitors from two countries excluding one page group,30,,1,INCLUDE,EVENT,1,country,in,Germany|France
+Selected Countries,,,,1,INCLUDE,EVENT,2,pagePath,not_contains,/help/
