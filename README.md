@@ -11,6 +11,8 @@ GA4 잠재고객 일괄 생성, 보고서 추출, 맞춤 측정기준 등록을 
 | [`data_extract/`](data_extract/README.md) | 조건을 넣은 보고서 일괄 추출 → CSV | Data API v1beta | 읽기만 |
 | [`property_setup/`](property_setup/README.md) | 맞춤 측정기준, 맞춤 측정항목, 주요 이벤트 일괄 등록 | Admin API v1beta | 바꿈 (`--apply` 때만) |
 
+**[웹 화면](webapp/README.md)** 에서도 쓸 수 있습니다. 윈도우는 `run_web.bat`, 맥은 `run_web.command` 를 더블클릭합니다.
+
 ## 알아 둘 점
 
 - **탐색(Exploration)의 세그먼트는 만들 수 없습니다.** 이를 만들거나 저장하는 공개 API 가 없습니다. 대신 잠재고객을 만들거나, 추출할 때 조건을 넣습니다.
@@ -47,7 +49,9 @@ export GA4_PROPERTY_ID="YOUR_PROPERTY_ID"
 
 구글이 제공하는 GA4 데모 계정은 Data API 를 쓸 수 없습니다. 시험할 때는 본인이 편집 권한을 가진 속성을 쓰세요.
 
-## 빠른 시작
+웹 화면을 쓰면 환경변수 대신 **설정** 화면에 입력해도 됩니다.
+
+## 빠른 시작 (명령줄)
 
 각 폴더의 `*_example.csv` 를 복사해 이름에서 `_example` 을 빼고 내용을 고칩니다. 실제 입력 CSV 와 `output/` 은 `.gitignore` 로 제외돼 있습니다.
 
@@ -72,6 +76,7 @@ python ga4_property_setup.py --apply
 
 ```bash
 python spec/offline_spec.py
+python spec/webapp_spec.py    # 웹 화면
 ```
 
 GA4 속성이나 인증 없이 돌아갑니다. 예시 CSV 로 만든 요청을 구글의 공개 API 명세와 대조하고, 미리보기에서 전송하지 않는지, 중복 생성을 막는지, 나눠 받은 행이 맞는지 확인합니다.

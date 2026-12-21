@@ -23,3 +23,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 웹 화면의 이 PC 설정과 실행 기록
+webapp/local_settings.json
+webapp/_jobs/

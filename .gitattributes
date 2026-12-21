@@ -1,0 +1,4 @@
+# 실행 파일은 OS 에 맞는 줄바꿈을 지킨다 (CRLF 면 맥에서 .command 가 실행되지 않음)
+*.command text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
