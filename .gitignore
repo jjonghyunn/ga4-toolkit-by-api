@@ -4,6 +4,17 @@
 *client_secret*.json
 *token*.json
 key/
+desktop-client.json
+client-secret*.json
+*service-account*.json
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.p12
+*.key
+.ga4-toolkit/
 
 # 실제 입력값과 실행 결과 (예시는 *_example.csv 만 올린다)
 *.csv

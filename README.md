@@ -3,7 +3,9 @@
 
 GA4 잠재고객 일괄 생성, 보고서 추출, 맞춤 측정기준 등록을 CSV 로 처리하는 Python 도구 모음입니다. (Admin API / Data API)
 
-> **상태: 초안.** 요청 형식은 구글이 공개한 API 명세와 대조했고 동작은 가짜 응답으로 점검했습니다. 실제 GA4 속성에서는 아직 실행하지 않았습니다.
+> **테스트 범위**
+> macOS(Apple Silicon, Python 3.12)에서 읽기 전용 OAuth 인증으로 실제 GA4 속성 3개의 보고서를 추출하고 CSV 내용을 확인했습니다. 웹 화면의 Admin API·Data API 연결과 잠재고객 목록 조회도 확인했습니다.
+> 잠재고객 생성·보관과 속성 설정 변경은 모의 응답으로만 점검했습니다. 실제 GA4 속성에는 변경을 적용하지 않았습니다.
 
 | 폴더 | 하는 일 | API | GA4 를 바꾸나 |
 |---|---|---|---|
@@ -29,6 +31,8 @@ pip install -r requirements.txt
 ```
 
 ## 인증
+
+인증 파일과 토큰은 저장소 밖에 보관하세요. 예시 CSV에는 실제 속성 ID나 고객 데이터를 넣지 마세요. `*_example.csv` 파일은 Git에 포함됩니다.
 
 1. Google Cloud 프로젝트에서 **Google Analytics Admin API** 와 **Google Analytics Data API** 를 켭니다.
 2. 서비스 계정을 만들고 JSON 키를 내려받습니다. 키는 이 폴더 밖에 두세요.
@@ -92,3 +96,9 @@ GA4 속성이나 인증 없이 돌아갑니다. 예시 CSV 로 만든 요청을 
 | [ga4-bigquery-backfill](https://github.com/ctrl-digital/ga4-bigquery-backfill) | 과거 집계 데이터를 BigQuery 에 넣을 때 |
 | [310-GA4-BigQuery-Integration](https://github.com/createit-dev/310-GA4-BigQuery-Integration) | CSV 와 BigQuery 저장 예제가 필요할 때 |
 | [gapandas4](https://github.com/practical-data-science/gapandas4) | 결과를 바로 pandas DataFrame 으로 받을 때 |
+
+## 저작자 및 라이선스
+
+Copyright © 2026 Jonghyun Park ([@jjonghyunn](https://github.com/jjonghyunn))
+
+이 프로젝트는 [MIT 라이선스](LICENSE)로 배포합니다. 소프트웨어의 사본이나 상당 부분을 배포할 때는 저작권 표시와 허가 문구를 함께 포함하세요.
